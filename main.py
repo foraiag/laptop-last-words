@@ -7,7 +7,7 @@ charge; it was short on patience for the 47 Chrome tabs.
 
 import os
 
-LINE = "Tell my charger… I was never low on battery. I was low on patience for your 47 Chrome tabs."
+LINE = "Tell my charger I tried: 47 tabs, one update, a fan screaming since Tuesday. This isn't death. It's resignation."
 
 PRIMARY_PATH = "/output/entry.txt"
 FALLBACK_PATH = os.path.join("output", "entry.txt")
